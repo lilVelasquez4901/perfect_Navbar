@@ -1,8 +1,13 @@
-import React from 'react'
+import mainMenu from '../data.js';
+import NavItems from '../components/NavItem.jsx'
 
-const Navbar = () => {
+function Navbar ({ tabs = mainMenu }) {
   return (
-    <div>Navbar</div>
+    <nav>
+        <ul>
+            {tabs.map((item) => <NavItems key={item.id} item={item} />)}    
+        </ul>    
+    </nav>
   )
 }
 
