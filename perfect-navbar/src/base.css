@@ -7,10 +7,13 @@ body {
   background: #f4f6fb;
   color: #1b1f2a;
   justify-self: space-evenly;
+  background: linear-gradient(270deg, #1a283a, #964815)
 } nav {
   border: 4px solid black;
   border-radius: 1rem;
   padding: 2rem;
   background: linear-gradient(90deg, orange, violet);
   margin: 1rem;
+} h1 {
+  color: #cdd9df;
 }
