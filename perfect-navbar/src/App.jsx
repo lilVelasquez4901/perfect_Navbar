@@ -1,9 +1,14 @@
 import Navbar from './components/Navbar';
+import rustedMenu from './dataMimic'
 
 function App() {
 
   return (
-    <Navbar/>
+    <>
+      <h1>Sunset Rose Bar</h1>
+      <Navbar/>
+      <Navbar tabs={rustedMenu}/>
+    </>
   )
 }
 

@@ -1,37 +1,6 @@
 @import './base.css'; 
-
-.person {
-    display: flex;
-    gap: 1rem;
-    align-items: center;
-    margin-bottom: 1rem;
-}
-
-.person h4,
-.person p{
-    margin: 0
-}
-
-.avatar {
-    width: 56px;
-    height: 56px;
-    display: grid;
-    place-items: center;
-    border-radius: 50%;
-    background: #e0f2f8;
-    color: #087ea4;
-    font-weight: bold;
-} .banner {
-    display:flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 1rem;
-    padding: 1rem;
-    margin-bottom: 2rem;
-    border-radius: 8px;
-    background: #fff4ce;
-    font-weight: bold;
-} nav > ul {
+/* Using index for anything beyond one tag*/
+ nav > ul {
     display: flex;
     flex-direction: row;
     gap: 1rem;
@@ -46,4 +15,38 @@
     position: absolute;
     top: 100%;
     left: 0;
+} #root {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+} nav > ul {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+    align-items: center;
+} .submenu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: max-content;
+    margin: 0;
+    padding: 0.5rem 1rem;
+    list-style: none;
+    text-align: left;
+    background: linear-gradient(180deg, darkblue, black);
+    color: white;
+} nav a, nav button {
+    color: inherit;
+    font: inherit;
+    text-decoration: none;
+} nav button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+} nav a:hover, nav a:focus-visible {
+    text-decoration: underline;
 }
